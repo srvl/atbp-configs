@@ -84,15 +84,13 @@ performance:
     # tick frequency. freq = (distanceToPlayer^2) / (2^value)",
     # If you want further away entities to tick less often, use 7.
     # If you want further away entities to tick more often, try 9.
-    activation-dist-mod: 8
+    activation-dist-mod: 7
     # A list of entities to ignore for activation
     blacklisted-entities:
-    - villager
     - axolotl
     - hoglin
     - zombified_piglin
     - goat
-  # Whether to cache expensive CraftEntityType#minecraftToBukkit call.
   enable-cached-minecraft-to-bukkit-entitytype-convert: true
   entity-goal:
     start-tick-chance:
@@ -132,7 +130,7 @@ performance:
   optimize-block-entities: true
   optimize-mob-despawn: false
   # Whether to only tick / update items in main hand and offhand instead of the entire inventory.
-  only-tick-items-in-hand: false
+  only-tick-items-in-hand: true
   optimize-mob-spawning: false
   optimize-no-action-time:
     disable-light-check: false
