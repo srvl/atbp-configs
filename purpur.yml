@@ -2054,7 +2054,6 @@ world-settings:
         can-skip-night: true
         critical-damage-multiplier: 1.5
         burp-delay: 10
-        burp-when-full: false
         ridable-in-water: false
         curse-of-binding:
           remove-with-weakness: false
