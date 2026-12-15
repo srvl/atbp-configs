@@ -66,12 +66,12 @@ world-settings:
     unload-frozen-chunks: false
     entity-activation-range:
       animals: 12
-      monsters: 24
-      raiders: 48
+      monsters: 16
+      raiders: 32
       misc: 8
       water: 8
-      villagers: 24
-      flying-monsters: 24
+      villagers: 16
+      flying-monsters: 16
       wake-up-inactive:
         animals-max-per-tick: 4
         animals-every: 1200
@@ -136,10 +136,10 @@ world-settings:
       pitcherplant-modifier: 100
     entity-tracking-range:
       players: 64
-      animals: 64
-      monsters: 64
+      animals: 48
+      monsters: 48
       misc: 32
-      display: 96
+      display: 64
       other: 64
     max-tick-time:
       tile: 50
