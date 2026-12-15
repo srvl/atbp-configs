@@ -67,8 +67,7 @@ settings:
         low: <gradient:#ff5555:#aa0000><text></gradient>
       tick-interval: 20
     tpsbar:
-      title: <gray>TPS<yellow>:</yellow> <tps> MSPT<yellow>:</yellow> <mspt> Ping<yellow>:</yellow>
-        <ping>ms
+      title: <gray>TPS<yellow>:</yellow> <tps> MSPT<yellow>:</yellow> <mspt> Ping<yellow>:</yellow> <ping>ms
       overlay: NOTCHED_20
       fill-mode: MSPT
       progress-color:
@@ -1794,7 +1793,6 @@ world-settings:
         can-skip-night: true
         critical-damage-multiplier: 1.5
         burp-delay: 10
-        burp-when-full: false
         ridable-in-water: false
         curse-of-binding:
           remove-with-weakness: false

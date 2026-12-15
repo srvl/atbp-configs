@@ -22,7 +22,7 @@ log-to-console:
     expired-message-warning: false
     not-secure-marker: true
   ignored-advancements: true
-  invalid-pool-element-error-log-level: info
+  invalid-pool-element-error-log-level: none
   invalid-statistics: true
   legacy-material-initialization: false
   null-id-disconnections: true
