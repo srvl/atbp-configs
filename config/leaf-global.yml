@@ -1,4 +1,3 @@
-
 # Leaf Config
 # 
 # Website: https://www.leafmc.one/
@@ -29,7 +28,7 @@ async:
     reject-policy: CALLER_RUNS
   # Make PlayerData saving asynchronously.
   async-playerdata-save:
-    enabled: true
+    enabled: false
   # ** Experimental Feature **
   # Make entity tracking asynchronously, can improve performance significantly,
   # especially in some massive entities in small area situations.
@@ -65,14 +64,14 @@ performance:
     # Useful for redstone/technical servers, can prevent machines from being exploded by TNT,
     # when player disconnected caused by Internet issue.
     dont-save-primed-tnt: true
-    dont-save-falling-block: true
+    dont-save-falling-block: false
   # Optimizes entity brains when
   # they're far away from the player
   dab:
     enabled: true
     # After enabling this, non-aquatic entities in the water will not be affected by DAB.
     # This could fix entities suffocate in the water.
-    dont-enable-if-in-water: false
+    dont-enable-if-in-water: true
     # This value determines how far away an entity has to be
     # from the player to start being effected by DEAR.
     start-distance: 12
@@ -86,17 +85,19 @@ performance:
     activation-dist-mod: 8
     # A list of entities to ignore for activation
     blacklisted-entities:
-    - VILLAGER
-    - HOGLIN
-  # Whether to cache expensive CraftEntityType#minecraftToBukkit call.
+    - villager
+    - axolotl
+    - hoglin
+    - zombified_piglin
+    - goat
   enable-cached-minecraft-to-bukkit-entitytype-convert: true
   entity-goal:
     start-tick-chance:
-      nearest-attackable-target: -1
-      follow-parent: -1
-      avoid-entity: -1
-      temptation: -1
-      enderman-look-for-player: -1
+      nearest-attackable-target: 30
+      follow-parent: 10
+      avoid-entity: 30
+      temptation: 30
+      enderman-look-for-player: 40
   # Use faster random generator?
   # Requires a JVM that supports Xoroshiro128PlusPlus.
   # Some JREs don't support this.
@@ -141,19 +142,19 @@ performance:
   optimized-powered-rails: true
   reduce-packets:
     reduce-entity-move-packets: true
-    reduce-entity-motion-packets: false
-    disable-useless-particles: false
+    reduce-entity-motion-packets: true
+    disable-useless-particles: true
   datapack:
     # Skip selecting inactive entities when using execute command.
     # Will improve performance on servers with massive datapack functions.
     skip-inactive-entity-for-execute-command: false
   skip-map-item-data-updates-if-map-does-not-have-craftmaprenderer: true
-  sleeping-block-entity: false
+  sleeping-block-entity: true
   # Skip mob spawning for chunks with repeated failures at least `min-failed`.
   # Valid range for `spawn-chance` is 0.0 to 100.0.
   # Failure counter does not increment when reach spawn limits.
   throttle-mob-spawning:
-    enabled: false
+    enabled: true
     monster:
       min-failed: 8
       spawn-chance: 25.0
@@ -197,7 +198,7 @@ fixes:
     mc-270656: false
     # Whether to fix the memory leak in the combat tracker caused by the mob constantly being damaged.
     # Mojira link: https://mojira.dev/MC-301114
-    mc-301114: false
+    mc-301114: true
     # Max allowed entries in mob's combat tracker.
     mc-301114-max-entries: 10240
     # Whether to fix the bug End City ship generation gets cut at chunk borders.
@@ -206,9 +207,9 @@ fixes:
   # Prevents entities from moving into weak loaded chunks.
   prevent-moving-into-weak-loaded-chunks:
     # Set to true to enable features below.
-    enabled: false
+    enabled: true
     # Prevents projectiles from moving into weak loaded chunks.
-    projectiles: false
+    projectiles: true
 
 ##############
 #  GAMEPLAY  #
@@ -241,7 +242,7 @@ gameplay-mechanisms:
     horizontal-force: 0.5
     # Upward motion for randomly dropped items.
     vertical-force: 0.2
-  ice-and-snow-chance: 48
+  ice-and-snow-chance: 128
   knockback:
     # Make snowball can knockback players.
     snowball-knockback-players: false
