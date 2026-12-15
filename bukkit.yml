@@ -26,10 +26,10 @@ settings:
 spawn-limits:
   monsters: 35
   animals: 5
-  water-animals: 10
+  water-animals: 5
   water-ambient: 10
-  water-underground-creature: 10
-  axolotls: 10
+  water-underground-creature: 5
+  axolotls: 5
   ambient: 1
 chunk-gc:
   period-in-ticks: 400
