@@ -85,7 +85,7 @@ world-settings:
     entity-activation-range:
       animals: 12
       monsters: 24
-      raiders: 56
+      raiders: 48
       misc: 8
       water: 8
       villagers: 24
