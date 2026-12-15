@@ -124,7 +124,7 @@ performance:
   # Whether to optimize player movement processing by skipping unnecessary edge checks and avoiding redundant view distance updates.
   optimize-player-movement: true
   # Whether to only tick / update items in main hand and offhand instead of the entire inventory.
-  only-tick-items-in-hand: false
+  only-tick-items-in-hand: true
   optimize-block-entities: true
   cache-biome:
     enabled: true
@@ -172,10 +172,9 @@ performance:
     # tick frequency. freq = (distanceToPlayer^2) / (2^value)",
     # If you want further away entities to tick less often, use 7.
     # If you want further away entities to tick more often, try 9.
-    activation-dist-mod: 8
+    activation-dist-mod: 7
     # A list of entities to ignore for activation
     blacklisted-entities:
-    - villager
     - axolotl
     - hoglin
     - zombified_piglin
