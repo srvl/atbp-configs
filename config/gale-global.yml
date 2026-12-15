@@ -35,7 +35,7 @@ log-to-console:
   unrecognized-recipes: false
 misc:
   keepalive:
-    send-multiple: false
+    send-multiple: true
   last-tick-time-in-tps-command:
     add-oversleep: false
     enabled: false

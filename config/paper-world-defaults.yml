@@ -79,7 +79,7 @@ chunks:
     wither_skull: 4
   fixed-chunk-inhabited-time: -1
   flush-regions-on-save: false
-  max-auto-save-chunks-per-tick: 16
+  max-auto-save-chunks-per-tick: 8
   prevent-moving-into-unloaded-chunks: true
 collisions:
   allow-player-cramming-damage: false
@@ -118,7 +118,7 @@ entities:
     mobs-can-always-pick-up-loot:
       skeletons: false
       zombies: false
-    nerf-pigmen-from-nether-portals: false
+    nerf-pigmen-from-nether-portals: true
     only-merge-items-horizontally: false
     parrots-are-unaffected-by-player-movement: false
     phantoms-do-not-spawn-on-creative-players: true
@@ -162,28 +162,28 @@ entities:
     despawn-range-shape: ELLIPSOID
     despawn-ranges:
       ambient:
-        hard: 72
+        hard: 56
         soft: 30
       axolotls:
-        hard: 72
+        hard: 56
         soft: 30
       creature:
-        hard: 72
+        hard: 56
         soft: 30
       misc:
-        hard: 72
+        hard: 56
         soft: 30
       monster:
-        hard: 72
+        hard: 56
         soft: 30
       underground_water_creature:
-        hard: 72
+        hard: 56
         soft: 30
       water_ambient:
-        hard: 72
+        hard: 56
         soft: 30
       water_creature:
-        hard: 72
+        hard: 56
         soft: 30
     despawn-time:
       llama_spit: disabled
@@ -198,7 +198,6 @@ entities:
     - Motion
     - sleeping_pos
     iron-golems-can-spawn-in-air: false
-    max-arrow-despawn-invulnerability: 200
     monster-spawn-max-light-level: default
     non-player-arrow-despawn-rate: 10
     per-player-mob-spawns: true
@@ -337,8 +336,8 @@ tick-rates:
       acquirepoi: 120
   container-update: 1
   dry-farmland: 2
-  grass-spread: 2
-  mob-spawner: 1
+  grass-spread: 4
+  mob-spawner: 2
   sensor:
     villager:
       secondarypoisensor: 80
