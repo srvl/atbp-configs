@@ -77,10 +77,9 @@ performance:
     # tick frequency. freq = (distanceToPlayer^2) / (2^value)",
     # If you want further away entities to tick less often, use 7.
     # If you want further away entities to tick more often, try 9.
-    activation-dist-mod: 8.0
+    activation-dist-mod: 7
     # A list of entities to ignore for activation
     blacklisted-entities:
-    - villager
     - axolotl
     - hoglin
     - zombified_piglin
@@ -119,7 +118,7 @@ performance:
   optimize-block-entities: true
   optimize-mob-despawn: false
   # Whether to only tick / update items in main hand and offhand instead of the entire inventory.
-  only-tick-items-in-hand: false
+  only-tick-items-in-hand: true
   optimize-no-action-time:
     disable-light-check: false
   # Whether to optimize player movement processing by skipping unnecessary edge checks and avoiding redundant view distance updates.
