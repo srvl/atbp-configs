@@ -60,7 +60,7 @@ world-settings:
     arrow-despawn-rate: 1200
     trident-despawn-rate: 1200
     zombie-aggressive-towards-villager: true
-    nerf-spawner-mobs: false
+    nerf-spawner-mobs: true
     enable-zombie-pigmen-portal-spawns: true
     wither-spawn-sound-radius: 0
     end-portal-sound-radius: 0
@@ -92,11 +92,11 @@ world-settings:
     entity-activation-range:
       animals: 12
       monsters: 24
-      raiders: 56
+      raiders: 48
       misc: 8
       water: 8
       villagers: 24
-      flying-monsters: 32
+      flying-monsters: 24
       wake-up-inactive:
         animals-max-per-tick: 4
         animals-every: 1200
@@ -119,8 +119,8 @@ world-settings:
       players: 64
       animals: 64
       monsters: 64
-      misc: 64
-      display: 72
+      misc: 32
+      display: 96
       other: 64
     ticks-per:
       hopper-transfer: 8
