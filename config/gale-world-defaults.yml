@@ -38,9 +38,9 @@ small-optimizations:
     acquire-poi-for-stuck-entity: 60
     check-nearby-item:
       hopper:
-        interval: 10
+        interval: 20
         minecart:
-          interval: 10
+          interval: 20
           temporary-immunity:
             check-for-minecart-near-item-interval: 20
             check-for-minecart-near-item-while-active: false
