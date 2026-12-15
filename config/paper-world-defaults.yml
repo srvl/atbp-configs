@@ -98,7 +98,7 @@ entities:
     allow-spider-world-border-climbing: true
     baby-zombie-movement-modifier: 0.5
     cooldown-failed-beehive-releases: true
-    disable-chest-cat-detection: false
+    disable-chest-cat-detection: true
     disable-creeper-lingering-effect: false
     disable-player-crits: false
     door-breaking-difficulty:
@@ -153,9 +153,18 @@ entities:
   spawning:
     all-chunks-are-slime-chunks: false
     alt-item-despawn-rate:
-      enabled: false
+      enabled: true
       items:
         cobblestone: 300
+        cobbled_deepslate: 300
+        netherrack: 300
+        dirt: 300
+        andesite: 300
+        diorite: 300
+        granite: 300
+        tuff: 300
+        gravel: 300
+        rotten_flesh: 600
     count-all-mobs-for-spawning: false
     creative-arrow-despawn-rate: 10
     despawn-range-shape: ELLIPSOID
