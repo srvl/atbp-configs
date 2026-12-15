@@ -1,4 +1,3 @@
-
 # Leaf Config
 # GitHub Repo: https://github.com/Winds-Studio/Leaf
 # Discord: https://discord.com/invite/gfgAwdSEuM
@@ -32,7 +31,7 @@ async:
     reject-policy: CALLER_RUNS
   # Make PlayerData saving asynchronously.
   async-playerdata-save:
-    enabled: true
+    enabled: false
   # ** Experimental Feature **
   # Make entity tracking asynchronously, can improve performance significantly,
   # especially in some massive entities in small area situations.
@@ -60,17 +59,17 @@ performance:
     # Useful for redstone/technical servers, can prevent machines from being exploded by TNT,
     # when player disconnected caused by Internet issue.
     dont-save-primed-tnt: true
-    dont-save-falling-block: true
+    dont-save-falling-block: false
   # Optimizes entity brains when
   # they're far away from the player
   dab:
     enabled: true
     # After enabling this, non-aquatic entities in the water will not be affected by DAB.
     # This could fix entities suffocate in the water.
-    dont-enable-if-in-water: false
+    dont-enable-if-in-water: true
     # This value determines how far away an entity has to be
     # from the player to start being effected by DEAR.
-    start-distance: 10
+    start-distance: 12.0
     # This value defines how often in ticks, the furthest entity
     # will get their pathfinders and behaviors ticked. 20 = 1s
     max-tick-freq: 20
@@ -78,14 +77,14 @@ performance:
     # tick frequency. freq = (distanceToPlayer^2) / (2^value)",
     # If you want further away entities to tick less often, use 7.
     # If you want further away entities to tick more often, try 9.
-    activation-dist-mod: 9
+    activation-dist-mod: 8.0
     # A list of entities to ignore for activation
     blacklisted-entities:
     - villager
     - axolotl
     - hoglin
     - zombified_piglin
-  # Whether to cache expensive CraftEntityType#minecraftToBukkit call.
+    - goat
   enable-cached-minecraft-to-bukkit-entitytype-convert: true
   fast-biome-manager-seed-obfuscation:
     # Replace vanilla SHA-256 seed obfuscation in BiomeManager with XXHash.
@@ -104,10 +103,10 @@ performance:
     # WARNING: This will affect world generation!!!
     enable-for-worldgen: false
     # Warn if you are not using legacy random source for slime chunk generation.
-    warn-for-slime-chunk: true
+    warn-for-slime-chunk: false
     # Use legacy random source for slime chunk generation,
     # to follow vanilla behavior.
-    use-legacy-random-for-slime-chunk: false
+    use-legacy-random-for-slime-chunk: true
     # Use direct random implementation instead of delegating to Java's RandomGenerator.
     # This may improve performance but potentially changes RNG behavior.
     use-direct-implementation: false
@@ -125,8 +124,8 @@ performance:
     disable-light-check: false
   # Whether to optimize player movement processing by skipping unnecessary edge checks and avoiding redundant view distance updates.
   optimize-player-movement: true
-  optimize-random-tick: true
-  optimize-waypoint: true
+  optimize-random-tick: false
+  optimize-waypoint: false
   # Whether to use optimized powered rails.
   # The implementation is based on RailOptimization made by GitHub@FxMorin
   optimized-powered-rails: true
@@ -147,7 +146,7 @@ performance:
   # Randomly skip 1-`spawn-chance`% of these chunks from spawning attempts.
   # Failure counter does not increment when spawn limits are reached.
   throttle-mob-spawning:
-    enabled: false
+    enabled: true
     monster:
       min-failed: 8
       spawn-chance: 25.0
@@ -239,7 +238,6 @@ gameplay-mechanisms:
     egg-knockback-players: false
     # Make players can knockback zombie.
     can-player-knockback-zombie: true
-    flush-location-while-knockback-player: false
     old-blast-protection-explosion-knockback: false
   # Enable to make only player pushable
   only-player-pushable: false
@@ -265,7 +263,7 @@ gameplay-mechanisms:
     min-spawn-delay: 200
     # Maximum delay (in ticks) between spawner spawns. Higher values slow down spawners.
     max-spawn-delay: 800
-  use-spigot-item-merging-mechanism: false
+  use-spigot-item-merging-mechanism: true
 
 #############
 #  NETWORK  #
