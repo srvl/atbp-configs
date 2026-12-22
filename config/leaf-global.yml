@@ -127,7 +127,7 @@ performance:
   # Whether to optimize player movement processing by skipping unnecessary edge checks and avoiding redundant view distance updates.
   optimize-player-movement: true
   optimize-random-tick: false
-  optimize-waypoint: false
+  optimize-waypoint: true
   # Whether to use optimized powered rails.
   # The implementation is based on RailOptimization made by GitHub@FxMorin
   optimized-powered-rails: true
