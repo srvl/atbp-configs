@@ -51,6 +51,8 @@ settings:
       damage: 0.2
     minecraft:white_bed:
       distance: 0.5
+    minecraft:shelf_mushroom:
+      distance: 0.5
   messages:
     cannot-ride-mob: <red>You cannot mount that mob
     afk-broadcast-away: <yellow><italic>%s is now AFK
@@ -145,7 +147,8 @@ settings:
         low: <gradient:#ff5555:#aa0000><text></gradient>
       tick-interval: 20
     tpsbar:
-      title: <gray>TPS<yellow>:</yellow> <tps> MSPT<yellow>:</yellow> <mspt> Ping<yellow>:</yellow> <ping>ms
+      title: <gray>TPS<yellow>:</yellow> <tps> MSPT<yellow>:</yellow> <mspt> Ping<yellow>:</yellow>
+        <ping>ms
       overlay: NOTCHED_20
       fill-mode: MSPT
       progress-color:
@@ -193,7 +196,7 @@ settings:
   limit-armor: true
   register-minecraft-debug-commands: false
   register-minecraft-disabled-commands: false
-config-version: 49
+config-version: 50
 world-settings:
   default:
     blocks:
@@ -339,6 +342,21 @@ world-settings:
         replant-crops: false
         replant-nether-warts: false
     mobs:
+      frostbite:
+        ridable: false
+        ridable-in-water: true
+        controllable: true
+        attributes:
+          max_health: 20.0
+          scale: 1.0
+          spawn_reinforcements: 0.1
+        jockey:
+          only-babies: true
+          chance: 0.05
+          try-existing-chickens: true
+        takes-damage-from-water: false
+        always-drop-exp: false
+        can-pick-up-loot: default
       bogged:
         ridable: false
         ridable-in-water: true
@@ -864,6 +882,7 @@ world-settings:
         always-drop-exp: false
         can-pick-up-loot: default
       sulfur_cube:
+        move-when-block-swallowed: false
         ridable: false
         ridable-in-water: true
         controllable: true
@@ -1617,6 +1636,7 @@ world-settings:
         hunger-exhaustion-amount: 0.004999999888241291
         saturation-regen-amount: 1.0
       player:
+        burp-volume: 0.5
         idle-timeout:
           kick-if-idle: true
           tick-nearby-entities: true
